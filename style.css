@@ -1,0 +1,82 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+h1 {
+  text-transform: uppercase;
+}
+body {
+  background: linear-gradient(rgb(194, 194, 235), rgb(216, 89, 89));
+}
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+  background-color: snow;
+  padding: 4rem 3rem;
+  border-radius: 4rem;
+  border: 0.5rem solid rgba(170, 170, 235, 0.3);
+  box-shadow: 0 0 2rem red;
+}
+.title {
+  grid-row: 1;
+  padding:0 0 1rem 0; 
+  margin: 0 0 4rem 0;
+  font-weight: 800;
+  position: relative;
+}
+.title::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(rgb(194, 194, 235), rgb(216, 89, 89));
+    transition: 3s;
+    height: 0.2rem;
+    transform: scaleX(0);
+    transform-origin: center;
+    
+}
+.title:hover::after{
+    transform: scaleX(1);
+}
+.temperatura {
+  grid-row: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  
+  align-items: center;
+  justify-content: center;
+}
+.temperatura input,
+.temperatura button {
+  width: 70%;
+  height: 35%;
+  border-radius: 1rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.temperatura button{
+    font-size: 1rem;
+    font-weight:700;
+    color: rgb(255, 255, 255);
+    background-color: rgb(114, 114, 200);
+}
+.resultado{
+    grid-row: 3;
+    max-width: 30rem;
+    max-height: 2rem;
+    font-size: 2rem;
+    text-align: center;
+    padding: 0;
+    margin: 0.1rem;
+}
